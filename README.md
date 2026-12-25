@@ -24,7 +24,7 @@ This solution utilizes a simple serverless architecture:
 
 ***Figure 1:*** *Architecture of static website hosting using Amazon S3. This diagram demonstrates how client requests are served directly from the S3 endpoint.*
 
-## 3.Prerequisites
+## 3. Prerequisites
 
 Before implementing this solution, the following requirements should be met:
 
