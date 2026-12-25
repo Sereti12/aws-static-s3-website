@@ -19,7 +19,7 @@ This solution utilizes a simple serverless architecture:
 * Access is controlled via a bucket policy granting public read-only access
 
 <p align="center">
-  <img src="Architecture.jpg" alt="Architecture Diagram" width="1000"/>
+  <img src="docs/images/Architecture.jpg" alt="Architecture Diagram" width="1000"/>
 </p>
 
 ***Figure 1:*** *Architecture of static website hosting using Amazon S3. This diagram demonstrates how client requests are served directly from the S3 endpoint.*
@@ -43,7 +43,7 @@ Before implementing this solution, the following requirements should be met:
 The above-mentioned configurations align with AWS best practices for simplified and secure permission control. 
 
 <p align="center">
-  <img src="Bucket settings.png" alt="Bucket Settings Diagram" width="1000"/>
+  <img src="docs/images/Bucket settings.png" alt="Bucket Settings Diagram" width="1000"/>
 </p>
 
 ***Figure 2:*** *S3 bucket configuration with ACLs disabled. Shows the bucket setup with modern access control configurations applied.*
@@ -57,7 +57,7 @@ Public access settings were adjusted to support static website hosting:
 This is important as it ensures that access is enabled, while limiting exposure to only necessary actions.
 
 <p align="center">
-  <img src="Block access.png" alt="Block access Diagram" width="1000"/>
+  <img src="docs/images/Block access.png" alt="Block access Diagram" width="1000"/>
 </p>
 
 ***Figure 3:*** *Public access settings configured for static website hosting, enabling controlled public read access for content delivery.* 
@@ -70,7 +70,7 @@ Static website hosting was enabled on the bucket:
 This allows the bucket to serve the web content over HTTP via the bucket website endpoint. 
 
 <p align="center">
-  <img src="Static file.png" alt="Static file Diagram" width="1000"/>
+  <img src="docs/images/Static file.png" alt="Static file Diagram" width="1000"/>
 </p>
 
 ***Figure 4:*** *Static website hosting enabled with an index document defined. This displays the configuration required for serving the web content.*
@@ -83,7 +83,7 @@ This allows the bucket to serve the web content over HTTP via the bucket website
 This allows the users to retrieve content without exposing write or administrative permissions. 
 
 <p align="center">
-  <img src="Policy.png" alt="Policy screenshot" width="1000"/>
+  <img src="docs/images/Policy.png" alt="Policy screenshot" width="1000"/>
 </p>
 
 ***Figure 5:*** *Bucket policy granting public read access. Demonstrates controlled public access using a resource-based policy.*
@@ -145,7 +145,7 @@ Specifies the scope of the policy.
 * Deployment validated by accessing the website via a browser. 
 
 <p align="center">
-  <img src="output.png" alt="output" width="1000"/>
+  <img src="docs/images/output.png" alt="output" width="1000"/>
 </p>
 
 ***Figure 6:*** *Successfully deployed a static website via bucket endpoint. Confirms the website is publicly accessible and functioning.*
